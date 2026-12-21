@@ -1,0 +1,8 @@
+Business_Area,Recommended_KPI,Measurement_Frequency,Target_Type
+Customer Payment Risk,Customer Late Payment Rate (%),Monthly,Reduce
+Overdue Receivables,Overdue Invoice Rate (%),Weekly,Reduce
+Customer Concentration Risk,Top 5 Customer Exposure Share (%),Monthly,Monitor
+Invoice Processing Efficiency,Average Invoice Processing Days,Weekly,Reduce
+Date Quality Issues,Negative Processing Date Rate (%),Monthly,Reduce
+Currency-wise Exposure,Currency-wise Recorded Exposure,Monthly,Monitor
+Collection Forecasting,Monthly Collection Forecast Error (%),Monthly,Improve Accuracy

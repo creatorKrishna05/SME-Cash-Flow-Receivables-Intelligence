@@ -1,0 +1,8 @@
+Business_Area,Recommended_Action,Expected_Business_Benefit
+Customer Payment Risk,Introduce risk-based customer payment monitoring,Better identification of customers requiring follow-up
+Overdue Receivables,Prioritize overdue invoices by age and recorded amount,Improved receivables follow-up prioritization
+Customer Concentration Risk,Set customer exposure monitoring limits,Reduced dependency on a small number of customers
+Invoice Processing Efficiency,Review workflows with processing delays above 5 days,Faster invoice processing
+Date Quality Issues,Investigate negative date sequences and correct source records,Improved data reliability
+Currency-wise Exposure,Maintain separate CAD and USD collection reports,Better currency-specific financial monitoring
+Collection Forecasting,Improve historical data coverage before forecasting,More reliable future forecasting

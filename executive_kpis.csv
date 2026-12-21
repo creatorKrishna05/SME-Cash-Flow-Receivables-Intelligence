@@ -1,0 +1,10 @@
+KPI,Value,Unit,Validation_Status
+Total Invoices,48839.0,Invoices,Validated
+Cleared Invoices,39158.0,Invoices,Validated
+Open Invoices,9681.0,Invoices,Validated
+CAD Late Payment Rate (%),74.84,Percent,Validated
+USD Late Payment Rate (%),39.07,Percent,Validated
+Overdue Invoice Rate (%),94.84,Percent,Validated - Historical Reference Date
+Top 5 CAD Customer Exposure (%),73.86,Percent,Validated
+Average Processing Days,0.81,Days,Validated - Includes Negative Dates
+Negative Processing Records,3526.0,Records,Validated - All Invoices

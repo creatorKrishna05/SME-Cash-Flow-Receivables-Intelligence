@@ -1,0 +1,3 @@
+invoice_currency,Total_Invoices,Late_Invoices,Early_Invoices,On_Time_Invoices,Average_Payment_Delay,Late_Payment_Rate
+CAD,3124,2338,520,266,6.25,74.84
+USD,36034,14080,13949,8005,0.37,39.07

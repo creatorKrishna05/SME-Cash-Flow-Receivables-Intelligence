@@ -1,0 +1,7 @@
+Area,Key_Insight,Management_Focus
+Payment Performance,CAD customers have a significantly higher late-payment rate than USD customers.,Strengthen customer-level payment monitoring.
+Receivables,94.84% of open invoices were overdue at the assumed reference date.,Prioritize overdue invoices for follow-up.
+Customer Concentration,Top 5 CAD customers account for 73.86% of recorded CAD exposure.,Monitor large customer exposures.
+Processing Efficiency,84.34% of invoices were processed on the same day or within 1-2 days.,Review delayed processing workflows.
+Data Quality,"2,805 cleared invoices show negative processing-day values.",Investigate date-sequence anomalies.
+Forecasting,"Only 17 months of history are available, with high volatility and a sharp recent decline.",Improve data history before forecasting.

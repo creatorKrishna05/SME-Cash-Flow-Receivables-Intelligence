@@ -1,0 +1,7 @@
+invoice_currency,Customer_Risk,Customer_Count,Total_Invoices,Average_Late_Rate
+CAD,High,34,2059,87.1
+CAD,Low / Insufficient History,87,263,55.98
+CAD,Medium,13,802,45.67
+USD,High,137,9243,82.13
+USD,Low / Insufficient History,671,18002,41.01
+USD,Medium,115,8789,42.67

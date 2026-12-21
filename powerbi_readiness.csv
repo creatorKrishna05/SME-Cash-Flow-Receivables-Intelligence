@@ -1,0 +1,8 @@
+Dashboard_Component,Required_Analysis,Readiness
+Executive Overview,Key business KPIs and management insights,Ready
+Payment Performance,Late payment rate by currency and customer,Ready
+Receivables Ageing,"Open invoices, ageing buckets and overdue exposure",Ready with historical-date limitation
+Customer Risk & Concentration,Customer risk categories and top customer exposure,Ready
+Invoice Processing Efficiency,Processing time and delayed invoice analysis,Ready
+Data Quality Monitoring,Negative date records and data validation results,Ready with data-quality flags
+Collection Forecasting,Monthly collection trends and forecasting indicators,Not ready for reliable forecasting

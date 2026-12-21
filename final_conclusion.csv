@@ -1,0 +1,7 @@
+Analysis_Area,Final_Conclusion,PowerBI_Readiness
+Payment Performance,CAD customers demonstrate higher historical late-payment risk than USD customers.,Ready
+Receivables Analysis,A high proportion of open invoices were overdue at the assumed historical reference date.,Ready with historical-date limitation
+Customer Concentration,CAD recorded exposure is highly concentrated among a small number of customers.,Ready
+Invoice Processing,"Most invoices were processed within two days, but some significant delays exist.",Ready
+Data Quality,Negative processing dates require further source-data investigation.,Ready with data-quality flags
+Forecasting Readiness,Limited historical coverage and recent volatility restrict reliable forecasting.,Limited - more data required

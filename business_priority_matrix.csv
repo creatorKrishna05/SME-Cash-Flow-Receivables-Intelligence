@@ -1,0 +1,8 @@
+Business_Area,Key_Finding,Business_Priority
+Customer Payment Risk,CAD customers show higher late-payment risk,High
+Overdue Receivables,94.84% of open invoices were overdue at the assumed reference date,High
+Customer Concentration Risk,Top 5 CAD customers account for 73.86% of recorded exposure,High
+Invoice Processing Efficiency,84.34% of invoices processed same day or within 1-2 days,Medium
+Date Quality Issues,"2,805 cleared invoices have negative processing days",High
+Currency-wise Exposure,CAD and USD show different payment patterns,High
+Collection Forecasting,High volatility and declining recent collection activity,Medium

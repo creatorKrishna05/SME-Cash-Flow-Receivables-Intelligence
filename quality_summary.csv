@@ -1,0 +1,5 @@
+Quality_Check,Exception_Count,Exception_Rate
+Negative Processing Days,3526,7.22
+Due Date Before Posting Date,137,0.28
+Cleared Invoice Missing Clear Date,0,0.0
+Open Invoice With Unexpected Clear Date,0,0.0
